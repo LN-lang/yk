@@ -1,4 +1,4 @@
-module github.com/LN-langyk
+module github.com/LN-lang/yk
 
 go 1.25.5
 
